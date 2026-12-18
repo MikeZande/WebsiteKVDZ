@@ -1,7 +1,7 @@
 import { site } from "@/shared/config/site";
 import { Container } from "@/shared/ui/Container";
 
-const link = "underline underline-offset-[3px] hover:text-gold";
+const link = "inline-block py-1.5 underline underline-offset-[3px] hover:text-gold md:py-0";
 
 export function SiteFooter() {
   return (
