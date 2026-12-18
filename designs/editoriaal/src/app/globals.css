@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-instrument-serif), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-inter), system-ui, "Segoe UI", sans-serif;
+}
+
+@theme {
+  /* Poedersuiker: de lichte basis */
+  --color-paper: #f6f4ef;
+  --color-paper-deep: #ece8df;
+  --color-sugar: #fbfaf7;
+
+  /* Nachtblauw: tekst en donkere vlakken */
+  --color-ink: #17233a;
+  --color-ink-soft: #24344f;
+  --color-ink-deep: #0e1626;
+  --color-ink-line: #34445f;
+  --color-mist: #c3ccd9;
+
+  /* Goudbruin van een gebakken oliebol: het enige accent */
+  --color-crust: #c98a3f;
+  --color-crust-deep: #8c5414;
+
+  --color-muted: #5a6373;
+  --color-line: #d8d2c6;
+
+  --color-note: #fff3cd;
+  --color-note-line: #d9a400;
+  --color-note-ink: #6b4e00;
+
+  --tracking-kicker: 0.18em;
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-paper font-sans text-[17px] leading-relaxed text-ink antialiased;
+  }
+
+  :focus-visible {
+    @apply rounded-[2px] outline-2 outline-offset-4 outline-crust-deep;
+  }
+
+  ::selection {
+    @apply bg-crust/30;
+  }
+}

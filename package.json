@@ -2,25 +2,23 @@
   "name": "website-kvdz",
   "version": "0.1.0",
   "private": true,
+  "workspaces": [
+    "designs/*"
+  ],
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
-  },
-  "dependencies": {
-    "next": "16.5.3",
-    "react": "19.3.1",
-    "react-dom": "19.3.1"
-  },
-  "devDependencies": {
-    "@tailwindcss/turbopack": "4.3.3",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "eslint": "^10",
-    "eslint-config-next": "16.5.3",
-    "tailwindcss": "4.3.3",
-    "typescript": "^5"
+    "dev": "node scripts/design.mjs dev",
+    "dev:all": "node scripts/design.mjs dev all",
+    "dev:origineel": "node scripts/design.mjs dev origineel",
+    "dev:rood-goud": "node scripts/design.mjs dev rood-goud",
+    "dev:editoriaal": "node scripts/design.mjs dev editoriaal",
+    "dev:poster": "node scripts/design.mjs dev poster",
+    "dev:modern": "node scripts/design.mjs dev modern",
+    "build": "node scripts/design.mjs build all",
+    "build:origineel": "node scripts/design.mjs build origineel",
+    "build:rood-goud": "node scripts/design.mjs build rood-goud",
+    "build:editoriaal": "node scripts/design.mjs build editoriaal",
+    "build:poster": "node scripts/design.mjs build poster",
+    "build:modern": "node scripts/design.mjs build modern",
+    "lint": "npm run lint --workspaces --if-present"
   }
 }

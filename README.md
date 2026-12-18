@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Website Kas. van der Zande & Zn.
 
-## Getting Started
+Deze repo bevat vijf losse designs voor de nieuwe website. Elk design is een volledig zelfstandige Next.js-app in `designs/<naam>`, met eigen code, afbeeldingen en configuratie. De apps delen alleen `node_modules` (npm workspaces).
 
-First, run the development server:
+## Zo start je het project
+
+Je hebt [Node.js](https://nodejs.org) nodig. Open een terminal in de hoofdmap van deze repo en voer uit:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev:all
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+`npm install` hoeft alleen de eerste keer (en na een wijziging in de packages). `npm run dev:all` start alle vijf de designs tegelijk; open daarna de adressen uit de tabel hieronder in je browser. Stoppen doe je met `Ctrl+C` in de terminal.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Wil je maar één design bekijken, gebruik dan het commando uit de kolom "Starten", bijvoorbeeld `npm run dev:rood-goud`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Design       | Map                    | Starten                    | Adres                  |
+| ------------ | ---------------------- | -------------------------- | ---------------------- |
+| Origineel    | `designs/origineel`    | `npm run dev:origineel`    | http://localhost:3000  |
+| Rood-goud    | `designs/rood-goud`    | `npm run dev:rood-goud`    | http://localhost:3001  |
+| Editoriaal   | `designs/editoriaal`   | `npm run dev:editoriaal`   | http://localhost:3002  |
+| Poster       | `designs/poster`       | `npm run dev:poster`       | http://localhost:3003  |
+| Modern       | `designs/modern`       | `npm run dev:modern`       | http://localhost:3004  |
 
-## Learn More
+## Commando's
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm install              # eenmalig, vanuit de root
+npm run dev:all          # alle vijf tegelijk, elk op een eigen poort
+npm run dev:<naam>       # een design los starten
+npm run build            # alle designs na elkaar bouwen
+npm run build:<naam>     # een design los bouwen
+npm run lint             # alle designs linten
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Een design toevoegen
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Kopieer een bestaande map naar `designs/<nieuwe-naam>` en pas `name` en de poort in `package.json` aan.
+2. Voeg de naam en poort toe aan `designs` in `scripts/design.mjs`.
+3. Voeg `dev:<naam>` en `build:<naam>` toe aan de root `package.json`.
+4. Draai `npm install` in de root.

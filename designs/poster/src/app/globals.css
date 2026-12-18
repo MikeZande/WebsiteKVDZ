@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  /* Straatfeest-poster: frietgeel, diep zwart, frisse mint en kermisroze */
+  --color-mustard: #ffc93c;
+  --color-mustard-deep: #f5b414;
+  --color-ink: #17120e;
+  --color-paper: #fff8e8;
+  --color-mint: #4fd6a8;
+  --color-pink: #ff8fb8;
+
+  --font-display: var(--font-anton), "Impact", "Arial Narrow", sans-serif;
+  --font-sans: var(--font-archivo), system-ui, "Segoe UI", sans-serif;
+
+  --shadow-hard-sm: 3px 3px 0 0 var(--color-ink);
+  --shadow-hard: 6px 6px 0 0 var(--color-ink);
+  --shadow-hard-lg: 10px 10px 0 0 var(--color-ink);
+  --shadow-hard-paper: 6px 6px 0 0 var(--color-paper);
+
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-wobble: wobble 3s ease-in-out infinite;
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  @keyframes wobble {
+    0%,
+    100% {
+      rotate: -12deg;
+    }
+    50% {
+      rotate: -6deg;
+    }
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-paper font-sans leading-relaxed text-ink antialiased;
+  }
+
+  :focus-visible {
+    @apply outline-3 outline-offset-3 outline-ink;
+  }
+}

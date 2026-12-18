@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-bricolage), system-ui, sans-serif;
+  --font-sans: var(--font-inter), system-ui, "Segoe UI", sans-serif;
+}
+
+@theme {
+  /* Licht en rustig als basis */
+  --color-paper: #faf7f2;
+  --color-sand: #f2ebe0;
+  --color-white: #ffffff;
+
+  /* Rood: helder en modern, met een diepe variant voor vlakken */
+  --color-red: #d42a1f;
+  --color-red-deep: #9f1a12;
+  --color-red-ink: #5c0d08;
+
+  /* Goud: warm honinggoud als accent */
+  --color-gold: #e8ae3c;
+  --color-gold-soft: #f7e3b5;
+  --color-gold-deep: #9a6a10;
+
+  /* Tekst en donkere vlakken */
+  --color-ink: #17110f;
+  --color-ink-soft: #2a211e;
+  --color-muted: #6b605a;
+  --color-line: #e5dccf;
+
+  --color-note: #fff3cd;
+  --color-note-line: #d9a400;
+  --color-note-ink: #6b4e00;
+
+  --radius-tile: 28px;
+  --shadow-float: 0 10px 40px -12px rgb(23 17 15 / 0.25);
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 7rem;
+  }
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-gold);
+    outline-offset: 3px;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+}

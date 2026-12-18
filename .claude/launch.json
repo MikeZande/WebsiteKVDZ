@@ -2,10 +2,49 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "next-dev",
+      "name": "origineel",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev"],
+      "runtimeArgs": [
+        "run",
+        "dev:origineel"
+      ],
       "port": 3000
+    },
+    {
+      "name": "rood-goud",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev:rood-goud"
+      ],
+      "port": 3001
+    },
+    {
+      "name": "editoriaal",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev:editoriaal"
+      ],
+      "port": 3002
+    },
+    {
+      "name": "poster",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev:poster"
+      ],
+      "port": 3003
+    },
+    {
+      "name": "modern",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev:modern"
+      ],
+      "port": 3004
     }
   ]
 }

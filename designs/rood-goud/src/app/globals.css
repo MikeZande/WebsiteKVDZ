@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  /* Rood: van bijna zwart bordeaux tot helder karmijn */
+  --color-wine-950: #1f070a;
+  --color-wine-900: #2e0b10;
+  --color-wine-800: #431018;
+  --color-wine-700: #5e1520;
+  --color-carmine: #8c1c2b;
+  --color-carmine-light: #a82a3b;
+
+  /* Goud: van donker brons tot bladgoud */
+  --color-gold-dark: #8f6a24;
+  --color-gold: #c9a04a;
+  --color-gold-light: #e6c97f;
+  --color-gold-pale: #f3e3b5;
+
+  /* Licht papier voor de rustige secties */
+  --color-ivory: #f8f0de;
+  --color-ivory-deep: #efe2c4;
+  --color-ink: #2a1215;
+  --color-ink-soft: #5c3a36;
+  --color-notice: #fff3cd;
+  --color-notice-border: #d9a400;
+  --color-notice-ink: #6b4e00;
+
+  --font-display: var(--font-playfair), Georgia, serif;
+  --font-engraved: var(--font-cinzel), Georgia, serif;
+  --font-serif: var(--font-lora), Georgia, serif;
+
+  --shadow-plaque: 0 18px 40px -12px rgba(20, 4, 6, 0.55);
+  --shadow-inset-gold: inset 0 0 0 1px rgba(201, 160, 74, 0.55);
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 1.5rem;
+  }
+
+  body {
+    @apply bg-wine-900 font-serif leading-relaxed text-ivory antialiased;
+  }
+
+  :focus-visible {
+    @apply outline-3 outline-offset-3 outline-gold-light;
+  }
+}
