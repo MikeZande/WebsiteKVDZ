@@ -1,3 +1,4 @@
+import { asset } from "@/shared/lib/asset";
 import { cn } from "@/shared/lib/cn";
 
 type Props = {
@@ -15,7 +16,7 @@ export function ArchPhoto({ src, alt, position = "center", className }: Props) {
         role="img"
         aria-label={alt}
         className="h-full min-h-[280px] rounded-t-full bg-cover"
-        style={{ backgroundImage: `url("${src}")`, backgroundPosition: position }}
+        style={{ backgroundImage: `url("${asset(src)}")`, backgroundPosition: position }}
       />
     </div>
   );

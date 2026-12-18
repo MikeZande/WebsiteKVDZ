@@ -34,17 +34,9 @@ npm run build:<naam>     # een design los bouwen
 npm run lint             # alle designs linten
 ```
 
-## Online zetten (demo-site met startpagina)
-
-`npm run build:showcase` bouwt alle vijf de designs als statische site in `showcase-dist/`, met een startpagina (`showcase/index.html`) waarop je een design kiest. In elk design staat linksonder een knop "Alle ontwerpen" om terug te gaan. Die knop bestaat alleen in deze demo-build, niet in de gewone `dev`- en `build`-commando's.
-
-- **GitHub Pages (gratis, voor een publieke repo):** de workflow in `.github/workflows/showcase.yml` doet alles bij elke push naar `main`. Zet eenmalig in GitHub onder Settings > Pages de bron op "GitHub Actions".
-- **Netlify, Cloudflare Pages of Vercel (gratis):** build-commando `npm run build:showcase`, publicatiemap `showcase-dist`.
-- Staat de site niet op het hoofdadres? Geef het basispad mee: `node scripts/build-showcase.mjs /mijn-pad`.
-
 ## Een design toevoegen
 
 1. Kopieer een bestaande map naar `designs/<nieuwe-naam>` en pas `name` en de poort in `package.json` aan.
-2. Voeg de naam en poort toe aan `designs` in `scripts/design.mjs`, de naam aan `designs` in `scripts/build-showcase.mjs`, en een kaart aan `showcase/index.html`.
+2. Voeg de naam en poort toe aan `designs` in `scripts/design.mjs`.
 3. Voeg `dev:<naam>` en `build:<naam>` toe aan de root `package.json`.
 4. Draai `npm install` in de root.

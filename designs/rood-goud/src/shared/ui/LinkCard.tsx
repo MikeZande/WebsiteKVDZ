@@ -1,3 +1,4 @@
+import { asset } from "@/shared/lib/asset";
 import Link from "next/link";
 import { cn } from "@/shared/lib/cn";
 
@@ -23,7 +24,7 @@ export function LinkCard({ href, title, description, image, className }: Props) 
         <div className="flex-1 rounded-t-full border-2 border-gold p-1">
           <div
             className="h-full min-h-[200px] rounded-t-full bg-cover bg-center"
-            style={{ backgroundImage: `url("${image}")` }}
+            style={{ backgroundImage: `url("${asset(image)}")` }}
           />
         </div>
         <h3 className="mt-6 font-display text-[30px] font-bold leading-tight text-gold-pale decoration-gold decoration-2 underline-offset-[6px] group-hover:underline">

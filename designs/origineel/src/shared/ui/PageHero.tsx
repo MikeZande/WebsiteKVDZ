@@ -1,3 +1,4 @@
+import { asset } from "@/shared/lib/asset";
 import { Container } from "./Container";
 
 type Props = {
@@ -11,7 +12,7 @@ export function PageHero({ title, image, description }: Props) {
     <div
       className="bg-cover bg-center pb-[72px] pt-[84px] text-white"
       style={{
-        backgroundImage: `linear-gradient(100deg, rgba(60,18,8,.88), rgba(60,18,8,.3)), url("${image}")`,
+        backgroundImage: `linear-gradient(100deg, rgba(60,18,8,.88), rgba(60,18,8,.3)), url("${asset(image)}")`,
       }}
     >
       <Container>

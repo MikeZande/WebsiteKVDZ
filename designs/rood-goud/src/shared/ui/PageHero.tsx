@@ -1,3 +1,4 @@
+import { asset } from "@/shared/lib/asset";
 import { Container } from "./Container";
 import { GoldFrame } from "./GoldFrame";
 import { Ornament } from "./Ornament";
@@ -14,7 +15,7 @@ export function PageHero({ title, image, description }: Props) {
     <div
       className="bg-cover bg-center py-16 md:py-24"
       style={{
-        backgroundImage: `linear-gradient(rgba(31,7,10,.78), rgba(31,7,10,.9)), url("${image}")`,
+        backgroundImage: `linear-gradient(rgba(31,7,10,.78), rgba(31,7,10,.9)), url("${asset(image)}")`,
       }}
     >
       <Container>
