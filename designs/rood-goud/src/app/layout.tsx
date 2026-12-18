@@ -3,6 +3,7 @@ import { Cinzel, Lora, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import { ScrollToTop } from "@/shared/layout/ScrollToTop";
 import { SiteFooter } from "@/shared/layout/SiteFooter";
+import { ShowcaseBackLink } from "@/shared/layout/ShowcaseBackLink";
 import { SiteHeader } from "@/shared/layout/SiteHeader";
 import { site } from "@/shared/config/site";
 
@@ -26,6 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Naar de inhoud
         </a>
+        <ShowcaseBackLink />
         <SiteHeader />
         <main id="inhoud" className="flex-1">
           {children}

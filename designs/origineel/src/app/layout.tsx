@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { ScrollToTop } from "@/shared/layout/ScrollToTop";
 import { SiteFooter } from "@/shared/layout/SiteFooter";
+import { ShowcaseBackLink } from "@/shared/layout/ShowcaseBackLink";
 import { SiteHeader } from "@/shared/layout/SiteHeader";
 import { site } from "@/shared/config/site";
 
@@ -15,6 +16,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="nl">
       <body className="flex min-h-screen flex-col">
         <ScrollToTop />
+        <ShowcaseBackLink />
         <SiteHeader />
         <main className="flex-1">{children}</main>
         <SiteFooter />

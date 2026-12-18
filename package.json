@@ -19,6 +19,7 @@
     "build:editoriaal": "node scripts/design.mjs build editoriaal",
     "build:poster": "node scripts/design.mjs build poster",
     "build:modern": "node scripts/design.mjs build modern",
-    "lint": "npm run lint --workspaces --if-present"
+    "lint": "npm run lint --workspaces --if-present",
+    "build:showcase": "node scripts/build-showcase.mjs"
   }
 }
